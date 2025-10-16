@@ -1,0 +1,11 @@
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.csproj.AssemblyReference.cache
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.Form1.resources
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.Form2.resources
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.Properties.Resources.resources
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.csproj.GenerateResource.cache
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.csproj.CoreCompileInputs.cache
+D:\RIFKIFOLD\formlogin\formlogin\bin\Debug\formlogin.exe.config
+D:\RIFKIFOLD\formlogin\formlogin\bin\Debug\formlogin.exe
+D:\RIFKIFOLD\formlogin\formlogin\bin\Debug\formlogin.pdb
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.exe
+D:\RIFKIFOLD\formlogin\formlogin\obj\Debug\formlogin.pdb
